@@ -4,7 +4,10 @@
 > https://www.bilibili.com/video/BV1dcRqYuECf?vd_source=112598388b1023a555cd258bec8b9ba6
 > https://github.com/wensm77/mcp_agent/tree/main
 
-实现极简 LLM+MCP+RAG 客户端。<br>
+使用国产Kimi开源模型,实现极简 LLM+MCP+RAG 客户端。<br>
+1.将知识库集成为 KnowledgeMCPClient 自定义 MCP 工具模块大模型自己决定是否调用。<br>
+2.不依赖高级框架(langChain,langGraph),更好的了解底层原理。<br>
+3.采用异步开发,了解异步开发的逻辑和流程。
 
 ## Step 1. 搭建 chatBot 模型
 ***
@@ -59,3 +62,4 @@ up主邀请码: x771DtAF <br>
 ![图片](./png/img4.png)
 ### 回复
 ![图片](./png/img5.png)
+# 享受搭建的乐趣吧！
